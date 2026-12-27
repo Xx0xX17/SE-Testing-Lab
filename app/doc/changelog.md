@@ -1,5 +1,32 @@
 # Changelog
 
+## 2026-12-20 (course multicase simulation)
+
+- Added three-bus P/Q inputs, a labeled topology, and restoration of saved
+  inputs and results from personal history.
+- History lists and details show a retry prompt after the page deadline.
+  The console rejects contradictory empty pages and duplicate run IDs.
+
+## 2026-12-18 (course simulation comparison and history)
+
+- Added the load factor and a comparison against the fixed-case reference.
+- Added the engineer's paginated run history, UTC acceptance times, results,
+  and failure details. The console refreshes history after a run and clears
+  results and pending queries when the session changes.
+
+## 2026-12-15 (course fixed-case simulation)
+
+- Added the simulation engineer's fixed-case console page using the authenticated
+  core API, with a run identifier, formatted voltage and line loading, and
+  explicit handling of rejected and unsuccessful runs.
+
+## 2026-12-13 (course Docker deployment)
+
+- Bound published infrastructure ports to loopback when using the course
+  deployment entry point. The PowerShell startup now checks the Cassandra
+  initializer separately from the running services so repeat startup succeeds
+  after the one-shot job exits normally.
+
 ## 2026-11-26 (source release archive and clean-build entry point)
 
 - Added `script/release-package.sh` (and the PowerShell counterpart) with
